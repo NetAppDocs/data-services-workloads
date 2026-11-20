@@ -1,0 +1,43 @@
+---
+sidebar: sidebar
+permalink: gcnv/create-storage-pool.html
+keywords: create storage pool, storage pool, Flex Unified, ONTAP mode, large volumes, auto-tiering, encryption, CMEK
+summary: "Create a Flex Unified ONTAP-mode storage pool for Google Cloud NetApp Volumes in NetApp Workload Factory."
+---
+= Create a Flex Unified storage pool in NetApp Workload Factory
+:icons: font
+:imagesdir: ../media/
+
+[.lead]
+Provision a Flex Unified ONTAP-mode storage pool and create volumes in it without using the Google Cloud console.
+
+== Before you begin
+Confirm that your role and credentials allow you to create a storage pool, so that the creation does not fail partway through.
+
+* You must have the Google Cloud NetApp Volumes Admin role. link:add-roles.html[Learn about Google Cloud NetApp Volumes roles].
+* You must have added credentials for the Google Cloud project. link:add-credentials.html[Learn how to add credentials].
+
+== Create a storage pool
+Choose the zone, capacity, and network for your volumes carefully. Some settings are permanent and cannot be changed after creation.
+
+NOTE: You can only createFlex Unified ONTAP-mode storage pools. Other service levels are not available.
+
+.Steps
+. Log in to the link:https://console.netapp.com[NetApp Console^].
+. Select the menu image:workloads-menu-icon.png[The hamburger menu icon is used to navigate to Workloads, the menu item for Workload Factory], *Storage* > *Google Cloud NetApp Volumes*.
+. Select *Create storage pool*.
+. In *Project and credentials*, select the Google Cloud project and the credentials.
+. In *Storage pool name*, enter a name for the storage pool. You can't change the name after you create the storage pool.
+. In *Region and location*, select the region and the location.
+. In *Availability zone*, select *Zonal* or *Regional*, and then select the zone. For a regional storage pool, also select the replica zone. You can't change the zone settings after you create the storage pool.
+. Optional: In *Large volumes support*, turn on *Enable large volume support*. You can't turn this setting off after you turn it on, and the storage pool then does not support block access.
+. In *Capacity and performance*, enter the capacity and select its unit, and then review the throughput and IOPS values. Workload Factory sets default values, and the allowed ranges depend on the region and location. You can't decrease the capacity after you create the storage pool.
+. In *Network*, select *Network in this project* or *Network shared with me*, and then select the VPC network.
+. In *Encryption*, keep *Google-managed* or select *Customer-managed (CMEK)*. Customer-managed encryption is available only when a customer-managed encryption key policy is configured for the region.
+. Optional: In *Auto-tiering*, turn on *Enable Auto-tiering* and enter the hot tier capacity.
++
+NOTE: Turning on *Enable hot tier auto increase* incurs additional costs. link:https://cloud.google.com/netapp/volumes/pricing[Learn about Google Cloud NetApp Volumes pricing^].
+. Review the summary, which shows each setting and whether you can edit it after creation, and then select *Create*.
+
+.Result
+Workload Factory returns you to the storage pool inventory, where the new storage pool shows the status Creating until creation completes. If creation fails, the error appears in link:../admin/monitor-operations.html[Tracker].
