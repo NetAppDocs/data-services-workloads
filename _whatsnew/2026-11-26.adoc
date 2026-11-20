@@ -4,6 +4,6 @@ These enhancements cover custom dashboards and other administration tasks in Wor
 
 ==== Edit a custom dashboard title and description
 
-You can edit the title and description of a custom dashboard from the dashboard catalog or the dashboard view so that the name and purpose stay accurate as the dashboard changes. Both fields are required, but two dashboards can have the same title.
+You can edit a custom dashboard's title and description from the dashboard catalog or the dashboard view to keep them accurate as the dashboard changes. Both fields are required, and two dashboards can have the same title.
 
 link:https://docs.netapp.com/us-en/data-services-workloads/admin/manage-custom-dashboards-fsx.html[Learn how to manage custom dashboards]
