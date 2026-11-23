@@ -5,19 +5,9 @@ Workload Factory now includes the following enhancements to the well-architected
 
 link:fsx-storage/configuration-analysis.html[Learn more about best practice recommendations for your FSx for ONTAP file systems.]
 
-===== Workload and workload category filters
-You can now filter the well-architected dashboard by workload and workload category. These filters help you focus on the configurations that are most relevant to your workloads.
-
-===== Workload-based recommendations
-When you select *View and fix* for a configuration, Workload Factory now shows whether each recommendation is workload-based or a general best practice. Workload-based recommendations come from analysis of your workloads. The recommendation type helps you decide whether a recommendation fits your workload and business needs.
-
-===== Configurations that need missing credentials
-Workload Factory now disables configurations that it can't evaluate with the credentials selected in the global filter, such as configurations that need database credentials. These configurations keep the *Not analyzed* status, and the *View and fix* action is disabled. Hover over the action to see why the configuration wasn't evaluated.
-
-==== New recommendations for SAP HANA workloads in the well-architected analysis
+===== New recommendations for SAP HANA workloads in the well-architected analysis
 Workload Factory now includes the following SAP HANA configurations in the well-architected analysis for FSx for ONTAP file systems:
 
-* *FSx for ONTAP backups for SAP HANA*: recommends disabling automatic FSx for ONTAP backups for SAP HANA and using application-aware backups instead.
 * *Ransomware protection for SAP HANA*: recommends disabling NetApp Autonomous Ransomware Protection with AI (ARP/AI) on SAP HANA data and log volumes and protecting them with SnapCenter tamperproof snapshots.
 * *Single Availability Zone deployment*: recommends placing SAP HANA data and log volumes on a Single-AZ file system.
 * *Dedicated storage VM for SAP HANA*: recommends using a storage VM dedicated to SAP HANA.
@@ -29,7 +19,7 @@ Workload Factory now includes the following SAP HANA configurations in the well-
 * *Application-consistent snapshots*: recommends protecting SAP HANA data volumes with SnapCenter plug-in for SAP HANA or SAP HANA data snapshots.
 * *Cold data tiering*: recommends the "None" tiering policy for SAP HANA data, log, and shared volumes so active database data stays on high-performance storage.
 
-==== New recommendations for Kubernetes workloads in the well-architected analysis
+===== New recommendations for Kubernetes workloads in the well-architected analysis
 Workload Factory now includes the following Kubernetes configurations in the well-architected analysis for FSx for ONTAP file systems:
 
 * *Snapshot expiration*: recommends deleting the VolumeSnapshot in Kubernetes so Kubernetes and the storage stay in sync.
@@ -39,21 +29,19 @@ Workload Factory now includes the following Kubernetes configurations in the wel
 * *Volume count*: recommends reducing the number of volumes on a file system before it reaches its volume limit so Kubernetes can create new persistent volumes after the limit is reached.
 * *Volume capacity headroom*: for volumes that back Kubernetes persistent volumes, recommends expanding the persistent volume claim or using a Trident _Autogrow Policy_ instead of resizing the volume. The 80% threshold is unchanged.
 
-==== New recommendations for storage VM name services
+===== New recommendations for storage VM name services
 *DNS and LDAP server redundancy*: recommends at least two DNS servers on storage VMs that use DNS, and at least two LDAP servers on storage VMs that use LDAP. A single server failure can block name resolution, domain authentication, or NFS access.
 
 ==== Volumes explorer enhancements
 
-===== Manage junction paths
-You can now manage where volumes are mounted in a storage VM namespace directly from Volumes explorer. Select *Manage junction paths* from the *Advanced* menu for a volume to view the storage VM namespace as a tree, then mount, unmount, or change the junction path for the volume. Workload Factory checks dependencies before it unmounts a volume. You can't unmount a volume that has other volumes mounted under it, and you get a warning when the volume has SMB shares. 
-
 ===== New Volumes explorer table columns
 The Volumes explorer table includes the following new columns:
 
-* *SMB shares*: lists the SMB shares for a volume. Each share name links to share management for the storage VM.
-* *Block device access*: lists the block devices in a volume that belong to an initiator group (igroup). Each block device links to its *Manage client access* page.
 * *Logical used size*: shows the space that clients see as used, before storage efficiency savings. This column appears by default.
 * *Junction path*: shows the junction path for a volume.
+
+===== Manage mount points
+You can now manage where volumes are mounted in a storage VM namespace directly from Volumes explorer. Select *Manage mount points* from the *Advanced* menu for a volume to view the storage VM namespace as a tree, then mount, unmount, or change the junction path for the volume. Workload Factory checks dependencies before it unmounts a volume. You can't unmount a volume that has other volumes mounted under it, and you get a warning when the volume has SMB shares. 
 
 ==== Nested junction paths for new volumes
 When you create a volume, you can now enter a nested junction path, such as `/test1/test2`, in the *Advanced configuration* section. 
