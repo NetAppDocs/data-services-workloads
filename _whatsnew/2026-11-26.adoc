@@ -1,9 +1,15 @@
 === Amazon FSx for NetApp ONTAP enhancements
 
+==== Associate multiple FSx for ONTAP file systems with a link
+
+You can now associate multiple FSx for ONTAP file systems with a new or existing link in one workflow, instead of repeating the association for each file system. You can authenticate the link by entering ONTAP credentials for each file system or by applying the same credentials to multiple file systems.
+ 
+link:https://docs.netapp.com/us-en/data-services-workloads/setup/links-overview.html[Learn more about links]
+
 ==== Well-architected dashboard enhancements
 Workload Factory now includes the following enhancements to the well-architected dashboard.
 
-link:fsx-storage/configuration-analysis.html[Learn more about best practice recommendations for your FSx for ONTAP file systems.]
+link:https://docs.netapp.com/us-en/data-services-workloads/fsx-storage/configuration-analysis.html[Learn more about best practice recommendations for your FSx for ONTAP file systems.]
 
 ===== New recommendations for SAP HANA workloads in the well-architected analysis
 Workload Factory now includes the following SAP HANA configurations in the well-architected analysis for FSx for ONTAP file systems:
@@ -46,7 +52,7 @@ You can now manage where volumes are mounted in a storage VM namespace directly 
 ==== Nested junction paths for new volumes
 When you create a volume, you can now enter a nested junction path, such as `/test1/test2`, in the *Advanced configuration* section. 
 
-link:fsx-storage/create-volume.html[Learn how to create a volume]
+link:https://docs.netapp.com/us-en/data-services-workloads/fsx-storage/create-volume.html[Learn how to create a volume]
 
 ==== File system inventory enhancements
 
@@ -56,15 +62,10 @@ You can now manage Performance tier (SSD) capacity and throughput capacity for o
 ===== New inventory columns
 The file system inventory includes new columns for SSD used capacity, SSD usage, P95 and P99 throughput, average and maximum throughput, HA pairs, and deployment type. 
 
-==== Associate multiple file systems with a link
-You can now associate multiple FSx for ONTAP file systems with a new or existing link in one workflow from the Link management page. You can enter different ONTAP credentials for each file system, or apply the same credentials to several file systems. 
-
-link:setup/links-overview.html[Learn more about links]
-
 ==== Improved snapshot capacity estimates in savings calculators
 All savings calculators use the same snapshot capacity calculation. The calculation adds snapshot capacity to the capacity pool tier and uses the used capacity when it's available, or the provisioned capacity otherwise. The shared calculation gives you more accurate FSx for ONTAP sizing and savings estimates.
 
-link:fsx-storage/explore-savings.html[Learn more about exploring savings]
+link:https://docs.netapp.com/us-en/data-services-workloads/fsx-storage/explore-savings.html[Learn more about exploring savings]
 
 === OCI NetApp Storage Service enhancements
 
