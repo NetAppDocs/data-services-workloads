@@ -16,7 +16,7 @@ Create or discover first-generation and second-generation FSx for ONTAP file sys
 
 == Create a storage system
 
-The first step is to create a storage system. If you already created a storage system in your cloud provider's console, you can <<Discover an existing cloud storage system,discover it using the NetApp Console>>.
+The first step is to create a storage system. If you already created a storage system in your cloud provider's console, you can <<discover-system,discover it using the NetApp Console>>.
 
 .About this task
 A storage VM is created when you create a file system. 
@@ -44,7 +44,7 @@ Quick create enables you to use a recommended best-practice configuration. You c
 . From the NetApp Console menu, select *Storage* and then *Management*. 
 . Select *Add system* from the Systems page. 
 . Select *Amazon Web Services* as the location, and then select *Add new* for Amazon FSx for NetApp ONTAP. 
-include::_include/create-file-system-quick.adoc[]
+include::../_include/create-file-system-quick.adoc[]
 
 .Result
 After you create the file system, you can view it on the Systems page. 
@@ -60,7 +60,7 @@ With Advanced create, you set all of the configuration options, including availa
 . From the NetApp Console menu, select *Storage* and then *Management*. 
 . Select *Add system* from the Systems page. 
 . Select *Amazon Web Services* as the location, and then select *Add new* for Amazon FSx for NetApp ONTAP. 
-include::_include/create-file-system-advanced.adoc[]
+include::../_include/create-file-system-advanced.adoc[]
 
 .Result
 
@@ -71,7 +71,7 @@ You can manage your FSx for ONTAP file systems in several ways, such as from Wor
 
 ====
 
-
+[[discover-system]]
 == Discover an existing FSx for ONTAP file system 
 
 If you previously provided your credentials for your cloud storage provider in Workload Factory, you can automatically discover your FSx for ONTAP file systems from the Discoverable systems page. You can also review available data services. 
