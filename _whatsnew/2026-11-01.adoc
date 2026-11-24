@@ -10,19 +10,19 @@ When new data is available, select *Load it now* in the notification banner to u
 
 Both *Refresh data* and *Load it now* create data collection events in Tracker.
 
-link:admin/manage-custom-dashboards-fsx.html#refresh-dashboard-data[Learn how to refresh custom dashboard data]
+link:https://docs.netapp.com/us-en/data-services-workloads/admin/manage-custom-dashboards-fsx.html#refresh-dashboard-data[Learn how to refresh custom dashboard data]
 
 ==== Specify regions for custom dashboards
 
 Custom dashboards now ask you to choose one or more regions if your request does not include them. Dashboard data is limited to the regions you select.
 
-link:admin/create-custom-dashboard-fsx.html[Learn how to create a custom dashboard]
+link:https://docs.netapp.com/us-en/data-services-workloads/admin/create-custom-dashboard-fsx.html[Learn how to create a custom dashboard]
 
 ==== IAM policy for FSx for ONTAP link creation
 
 The CloudFormation template and Terraform code for creating links now use an IAM policy instead of inline Lambda permissions.
 
-link:fsx-storage/create-link.html[Learn how to create a link]
+link:https://docs.netapp.com/us-en/data-services-workloads/fsx-storage/create-link.html[Learn how to create a link]
 
 ==== Audit and tracking for AI agent actions
 
@@ -30,7 +30,7 @@ You can now use Tracker to review changes to AI agent settings and, in read/writ
 
 Resource changes made through Workload Factory APIs are logged by the Workload Factory service that performs the operation.
 
-link:admin/learn-agent.html#audit-and-tracking-for-agent-actions[Learn about audit and tracking for agent actions]
+link:https://docs.netapp.com/us-en/data-services-workloads/admin/learn-agent.html[Learn about audit and tracking for agent actions]
 
 === Amazon FSx for NetApp ONTAP enhancements
 
@@ -89,7 +89,7 @@ Workload Factory now uses AWS Cost and Usage Reports (CUR) instead of AWS Cost E
 
 Workload Factory provides enhanced guidance within the user interface for migrating storage VMs. This includes step-by-step instructions and a test run before committing the migration to production.
 
-link:fsx-storage/create-replication.html[Learn more about storage VM migration]
+link:https://docs.netapp.com/us-en/data-services-workloads/fsx-storage/create-replication.html[Learn more about storage VM migration]
 
 ==== Replication lag email notification improvement
 
@@ -125,6 +125,46 @@ image:well-architected-menu-option.png[Well-architected menu option in the Workl
 ==== Throughput decision points
 You can now see client throughput recommendations and automation decision points. Hover over a decision point to view details, such as the current and recommended SKU or breached metrics in time window (%).
 
+=== Workload Factory for VMware enhancements
+
+These enhancements cover the EVS TCO calculator for VMware migrations.
+
+==== Support for i7i.metal-24xl and i7i.metal-48xl instances in the EVS TCO calculator
+
+The EVS TCO calculator now supports AWS i7i.metal-24xl and i7i.metal-48xl EC2 instances as cluster hosts. Compared to i4i.metal configurations, i7i.metal-24xl instances lower the EVS starting cost by about 33% for compute and 25% for vSAN storage.
+
+The calculator compares all instance types and automatically selects the lowest-cost option. A new comparison section displays EVS host configurations side by side, making it easier to choose the best setup for your needs.
+
+link:https://docs.netapp.com/us-en/data-services-workloads/fsx-vmware/calculate-evs-savings.html[Calculate estimated savings for EVS]
+
+=== Workload Factory for EDA enhancements
+
+These enhancements cover volume details in latency analysis, a file system pressure check, throughput decision points, and running a latency analysis again.
+
+==== View volume details during latency analysis
+
+You can view more volume details in Workload Factory while you analyze a latency event so that you can see how the volume is configured. The Detailed latency analysis page shows *Volume type* (RW or DP) and *Volume style* (FlexVol or FlexGroup).
+
+link:https://docs.netapp.com/us-en/data-services-workloads/fsx-eda/task-analyze-latency-trends.html[Learn how to analyze latency trends]
+
+==== Check file system pressure for a latency event
+
+In Workload Factory, you can check whether file system pressure affected performance when a latency event occurred so that you can decide whether to investigate the file system. For a volume with a latency alert, you can view CloudWatch data from the 40 minutes before the event and open the file system to investigate further.
+
+link:https://docs.netapp.com/us-en/data-services-workloads/fsx-eda/learn-latency-monitoring.html#file-system-pressure[Learn about file system pressure checks]
+
+==== Review throughput decision points for EDA
+
+You can review client throughput decision points on the EDA Overview dashboard so that you can see when Workload Factory recommended or applied a throughput change. Hover over a decision point to view details, such as the current and recommended SKU or the breached metrics in the time window.
+
+link:https://docs.netapp.com/us-en/data-services-workloads/fsx-eda/task-use-overview-dashboard.html#analyze-capacity-and-throughput-trends-and-decision-points[Learn how to review throughput decision points]
+
+==== Run a latency analysis again
+
+You can run a latency analysis again in Workload Factory for a volume so that you can refresh the results after you investigate or make a change. Select *Run analysis again* to start a new analysis and update the results.
+
+link:https://docs.netapp.com/us-en/data-services-workloads/fsx-eda/task-analyze-latency-issues.html[Learn how to analyze latency issues]
+
 === Google Cloud NetApp Volumes enhancements
 
 ==== View Google Cloud NetApp Volumes storage pools
@@ -141,5 +181,5 @@ Configuration assessments are available for the following pillars of the OCI Wel
 * Operational excellence: host-visible capacity reporting and volume capacity headroom
 * Cost optimization: cold data tiering, snapshot cleanup, and storage efficiencies
 
-Learn more about link:oci/configuration-analysis.html[the well-architected analysis for OCI NSS systems] and about link:oci/improve-configurations.html[implementing well-architected configurations].
+Learn more about link:https://docs.netapp.com/us-en/data-services-workloads/oci/add-credentials-oci.html[the well-architected analysis for OCI NSS systems] and about link:https://docs.netapp.com/us-en/data-services-workloads/oci/improve-configurations.html[implementing well-architected configurations].
 
