@@ -1,6 +1,6 @@
 === Google Cloud NetApp Volumes enhancements
 
-These enhancements cover storage pool creation and deletion, Volumes explorer, volume creation and deletion, adding a system across regions, and managing a system from the right panel.
+These enhancements cover storage pool creation and deletion, Volumes explorer, volume deletion, adding a system across regions, and managing a system from the right panel.
 
 ==== Create a Flex Unified storage pool
 
@@ -25,12 +25,6 @@ link:https://docs.netapp.com/us-en/data-services-workloads/gcnv/view-storage-poo
 You can view your Google Cloud NetApp Volumes in Volumes explorer so that you can work across projects from one page. Filter the list by project, credentials, and region.
 
 link:https://docs.netapp.com/us-en/data-services-workloads/gcnv/view-volumes.html[Learn how to view volumes]
-
-==== Create a volume
-
-You can create a volume on a Ready Flex Unified ONTAP mode storage pool from Volumes explorer. Choose file access or block access. Block access is not available when the pool has large volumes enabled. Creation continues after you leave the page, and a failure is recorded in Tracker.
-
-link:https://docs.netapp.com/us-en/data-services-workloads/gcnv/create-volume.html[Learn how to create a volume]
 
 ==== Delete a volume
 

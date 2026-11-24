@@ -325,8 +325,6 @@ sidebar:
           url: /gcnv/delete-storage-pool.html
         - title: View volumes for Google Cloud NetApp Volumes
           url: /gcnv/view-volumes.html
-        - title: Create a volume on a Flex Unified storage pool
-          url: /gcnv/create-volume.html
         - title: Delete a Google Cloud NetApp Volumes volume
           url: /gcnv/delete-volume.html
         - title: Configuration analysis for Google Cloud NetApp Volumes
