@@ -34,12 +34,12 @@ link:https://docs.netapp.com/us-en/data-services-workloads/gcnv/delete-volume.ht
 
 ==== Add a system across all regions
 
-When you add a Google Cloud NetApp Volumes system, region is optional and defaults to all regions. Workload Factory discovers storage pools in every region for the credentials you select. A selected region sets what the system shows on the canvas and what Compliance and DRaaS use. It does not limit discovery. Removing the system from the Console does not delete the storage pools or volumes in Google Cloud.
+When you add a Google Cloud NetApp Volumes system, region is optional and defaults to all regions. Workload Factory discovers storage pools in every region for the credentials you select. A selected region sets what the system shows on the canvas and what Compliance and DRaaS use. It does not limit discovery.
 
 link:https://docs.netapp.com/us-en/data-services-workloads/gcnv/create-discover-systems.html[Learn how to add a system]
 
 ==== Manage a system from the right panel
 
-The right panel of a Google Cloud NetApp Volumes system lets you view its volumes, enter the system, and remove the system from the NetApp Console. Removing the system does not delete the storage pools or volumes in Google Cloud.
+The right panel of a Google Cloud NetApp Volumes system lets you view its volumes and enter the system from the NetApp Console.
 
-link:https://docs.netapp.com/us-en/data-services-workloads/gcnv/create-discover-systems.html[Learn how to remove a system]
+link:https://docs.netapp.com/us-en/data-services-workloads/gcnv/view-volumes.html[Learn how to view volumes]

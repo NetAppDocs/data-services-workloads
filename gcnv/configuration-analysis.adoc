@@ -21,7 +21,7 @@ Key capabilities include:
 == Analysis requirements
 For a complete storage pool analysis, you must do the following: 
 
-* link:create-discover-systems.html[Add or discover your Google Cloud NetApp Volumes system in the NetApp Console^].
+* link:create-discover-systems.html[Add your Google Cloud NetApp Volumes system to NetApp Console^].
 
 * Grant _view, planning, and analysis_ permissions in your Google Cloud account. 
 +

@@ -1,10 +1,10 @@
 ---
 sidebar: sidebar
 permalink: gcnv/create-discover-systems.html
-keywords: Google Cloud NetApp Volumes, add system, discover system, remove system, system name, credentials, region, discover, NetApp Console
-summary: "Add or discover a Google Cloud NetApp Volumes system in the NetApp Console to manage its storage pools, volumes, and data services."
+keywords: Google Cloud NetApp Volumes, gcnv, add system, system name, credentials, region, NetApp Console
+summary: "Add a Google Cloud NetApp Volumes system to the NetApp Console to manage its storage pools, volumes, and data services."
 ---
-= Add or discover a Google Cloud NetApp Volumes system in NetApp Console
+= Add a Google Cloud NetApp Volumes system in NetApp Console
 :hardbreaks:
 :nofooter:
 :icons: font
@@ -12,7 +12,7 @@ summary: "Add or discover a Google Cloud NetApp Volumes system in the NetApp Con
 :imagesdir: ../media/
 
 [.lead]
-Add or discover a Google Cloud NetApp Volumes system so that you can manage its storage pools and volumes from the NetApp Console.
+Add a Google Cloud NetApp Volumes system so that you can manage its storage pools and volumes from the NetApp Console.
 
 == Add a system
 Register the project you want to manage so that Workload Factory includes its storage pools in every region.
@@ -32,39 +32,3 @@ NOTE: The region does not limit discovery. Workload Factory discovers storage po
 
 .Result
 The NetApp Console shows the system on the Systems page. You can add any number of systems for the same credentials.
-
-== Discover a system
-Find systems that Workload Factory has already detected so that you can manage them with the systems you add.
-
-.About this task
-You can discover a system only once within an account and attach it to one workspace. You can later remove the system and associate it with a different workspace.
-
-.Before you begin
-Add credentials for your Google Cloud NetApp Volumes project in Workload Factory. link:add-credentials.html[Learn how to add credentials].
-
-.Steps
-. From the NetApp Console menu, select *Storage*, then *Management*, and then *Discoverable systems*.
-. The count of discovered systems displays. Select *Discover*.
-. Select one or more systems and select *Discover*.
-
-[NOTE]
-===============================
-* If you select an unnamed system, you will receive a prompt to enter a name for the system.
-
-* If you select a system that doesn't have the credentials required to manage it from the Console, you'll receive a prompt to select credentials with the required permissions.
-===============================
-
-.Result
-The NetApp Console shows the discovered system on the Systems page.
-
-== Remove a system
-Stop managing a system from the NetApp Console without deleting its storage pools or volumes in Google Cloud.
-
-.Steps
-. In the right panel, open the 3-dot menu for the system, and then select *Remove system*.
-. Select *Remove*.
-
-.Result
-The NetApp Console no longer shows the system on the Systems page.
-
-NOTE: Removing the system from the NetApp Console does not delete the storage pools or volumes in Google Cloud.
