@@ -319,14 +319,8 @@ sidebar:
           url: /gcnv/add-credentials.html
         - title: View Google Cloud NetApp Volumes storage pools
           url: /gcnv/view-storage-pools.html
-        - title: Create a Flex Unified storage pool
-          url: /gcnv/create-storage-pool.html
         - title: Delete a Google Cloud NetApp Volumes storage pool
           url: /gcnv/delete-storage-pool.html
-        - title: View volumes for Google Cloud NetApp Volumes
-          url: /gcnv/view-volumes.html
-        - title: Delete a Google Cloud NetApp Volumes volume
-          url: /gcnv/delete-volume.html
         - title: Configuration analysis for Google Cloud NetApp Volumes
           url: /gcnv/configuration-analysis.html
         - title: Improve storage pool configurations

@@ -23,5 +23,4 @@ A storage pool's service level is Standard, Premium, Extreme, Flex File, or Flex
 . Select a storage pool's name to open its details, including the throughput and description.
 
 .Related information
-* link:create-storage-pool.html[Create a Flex Unified storage pool]
 * link:delete-storage-pool.html[Delete a Google Cloud NetApp Volumes storage pool]

@@ -14,7 +14,7 @@ Delete a storage pool that no longer contains volumes, without using the Google 
 == Before you begin
 Make sure your storage pool and user role allow deletion so the delete option is available when needed.
 
-* The storage pool must have no volumes. link:delete-volume.html[Learn how to delete a volume].
+* The storage pool must have no volumes.
 * The storage pool must be in the Ready or Error state.
 * You must have the Google Cloud NetApp Volumes Admin role.
 
