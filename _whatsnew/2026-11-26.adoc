@@ -1,0 +1,27 @@
+=== Google Cloud NetApp Volumes enhancements
+
+These enhancements cover storage pool deletion, opening the storage pool inventory from a system, adding a system across regions, and managing a system from the right panel.
+
+==== Delete a storage pool
+
+You can delete a Google Cloud NetApp Volumes storage pool that has no volumes and is Ready or Error. The delete cannot be undone. If the delete fails, the pool stays in the inventory and the error is in Tracker.
+
+link:https://docs.netapp.com/us-en/data-services-workloads/gcnv/delete-storage-pool.html[Learn how to delete a storage pool]
+
+==== Open the storage pool inventory from a system
+
+*Enter system* on a Google Cloud NetApp Volumes system opens the storage pool inventory in Workload Factory, with that system's project, credentials, and region already selected. A system that covers all regions opens with every region selected.
+
+link:https://docs.netapp.com/us-en/data-services-workloads/gcnv/view-storage-pools.html[Learn how to view storage pools]
+
+==== Add a system across all regions
+
+When you add a Google Cloud NetApp Volumes system, region is optional and defaults to all regions. Workload Factory discovers storage pools in every region for the credentials you select. A selected region sets what the system shows on the canvas and what Compliance and DRaaS use. It does not limit discovery.
+
+link:https://docs.netapp.com/us-en/data-services-workloads/gcnv/create-discover-systems.html[Learn how to add a system]
+
+==== Manage a system from the right panel
+
+The right panel of a Google Cloud NetApp Volumes system lets you view its volumes and enter the system from the NetApp Console.
+
+link:https://docs.netapp.com/us-en/data-services-workloads/gcnv/view-storage-pools.html[Learn how to view storage pools]
