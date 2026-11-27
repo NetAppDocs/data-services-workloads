@@ -187,6 +187,10 @@ After a NAS volume isn't used for 31 days, archive the data to the capacity pool
 +
 Delete any volume clones older than 30 days to optimize storage usage and reduce costs.
 
+* *Clone cleanup* 
++
+Delete any volume clones older than 30 days to optimize storage usage and reduce costs.
+
 === Performance efficiency
 Performance efficiency helps you ensure that your storage resources are used effectively and that workloads perform optimally.
 
