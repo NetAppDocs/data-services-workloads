@@ -1,0 +1,9 @@
+=== Google Cloud NetApp Volumes enhancements
+
+These enhancements cover volume creation.
+
+==== Create a volume on a Flex Unified storage pool
+
+You can create a volume on a Ready Flex Unified ONTAP mode storage pool from Volumes explorer so that you can provision storage without the ONTAP CLI or REST API. Choose file access or block access. Block access is not available when the pool has large volumes enabled. Creation continues after you leave the page, and a failure is recorded in Tracker.
+
+link:https://docs.netapp.com/us-en/data-services-workloads/gcnv/create-volume.html[Learn how to create a volume]
