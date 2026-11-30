@@ -73,7 +73,13 @@ link:https://docs.netapp.com/us-en/workload-eda/task-analyze-latency-issues.html
 
 === Google Cloud NetApp Volumes enhancements
 
-These enhancements cover storage pool deletion, opening the storage pool inventory from a system, adding a system across regions, and managing a system from the right panel.
+These enhancements cover volume creation, storage pool deletion, opening the storage pool inventory from a system, adding a system across regions, and managing a system from the right panel.
+
+==== Create a volume
+
+You can create a volume on a Ready Flex Unified ONTAP mode storage pool from Volumes explorer. Choose file access or block access. Block access is not available when the pool has large volumes enabled. Creation continues after you leave the page, and a failure is recorded in Tracker.
+
+link:https://docs.netapp.com/us-en/data-services-workloads/gcnv/create-volume.html[Learn how to create a volume]
 
 ==== Delete a storage pool
 
