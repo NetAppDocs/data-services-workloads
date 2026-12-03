@@ -27,4 +27,18 @@ Workload Factory now includes the following Kubernetes configurations in the wel
 * *Volume count*: recommends reducing the number of volumes on a file system before it reaches its volume limit so Kubernetes can create new persistent volumes after the limit is reached.
 * *Volume capacity headroom*: for volumes that back Kubernetes persistent volumes, recommends expanding the persistent volume claim or using a Trident _Autogrow Policy_ instead of resizing the volume. The 80% threshold is unchanged.
 
-link:https://docs.netapp.com/us-en/data-services-workloads/fsx-storage/configuration-analysis.html[Learn more about best practice recommendations for your FSx for ONTAP file systems.]
+link:https://docs.netapp.com/us-en/data-services-workloads/fsx-storage/configuration-analysis.html[Learn more about best practice recommendations for your FSx for ONTAP file systems.]=== Google Cloud NetApp Volumes enhancements
+
+=== Google Cloud NetApp Volumes enhancements
+
+These improvements support creating volumes.
+
+==== Create a volume on a Flex Unified storage pool
+
+You can create a volume in a Ready Flex Unified ONTAP storage pool from the Volumes Explorer. This lets you set up storage without using the ONTAP CLI or REST API.
+
+Choose either file access or block access. Block access is unavailable if large volumes are enabled for the storage pool.
+
+Volume creation continues even after you leave the page. If creation fails, the failure appears in Tracker.
+
+link:https://docs.netapp.com/us-en/data-services-workloads/gcnv/create-volume.html[Learn how to create a volume]
