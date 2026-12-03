@@ -28,10 +28,3 @@ Workload Factory now includes the following Kubernetes configurations in the wel
 * *Volume capacity headroom*: for volumes that back Kubernetes persistent volumes, recommends expanding the persistent volume claim or using a Trident _Autogrow Policy_ instead of resizing the volume. The 80% threshold is unchanged.
 
 link:https://docs.netapp.com/us-en/data-services-workloads/fsx-storage/configuration-analysis.html[Learn more about best practice recommendations for your FSx for ONTAP file systems.]
-
-=== OCI NetApp Storage Service enhancements
-
-==== CloudShell support for OCI NetApp Storage Service
-You can now use CloudShell to manage your OCI NetApp Storage Service resources. CloudShell provides a browser-based terminal that you can use to interact with your resources. 
-
-link:https://docs.netapp.com/us-en/data-services-workloads/admin/use-cloudshell.html[Learn more about using CloudShell]
