@@ -18,10 +18,10 @@ Before you begin, do the following:
 * To manage SMB/CIFS shares, you must associate a link. link:create-link.html[Learn how to associate an existing link or to create and associate a new link^]. After the link associates, return to this task.
 * Determine the users or groups to give access to and the level of permissions to give them.
 
-// GitHub issue TLVeng/wfoci: confirm how OCI NSS volumes appear in the Volumes explorer.
-
 == Create an SMB/CIFS share for a volume
-Create an SMB/CIFS share for a volume.
+Create an SMB/CIFS share for a volume. 
+
+NOTE: A CIFS server is required to create SMB/CIFS shares.
 
 .Steps
 . Log in to the link:https://console.netapp.com[NetApp Console^].
