@@ -35,6 +35,10 @@ sidebar:
           entries: 
             - title: Learn about FSx for ONTAP
               url: /fsx-storage/learn-fsx-ontap.html
+            - title: Quick start for FSx for ONTAP
+              url: /fsx-storage/quick-start-fsx.html
+            - title: Add AWS credentials to your Workload Factory account
+              url: /fsx-storage/add-credentials.html
             - title: Explore savings
               url: /fsx-storage/explore-savings.html
             - title: Create storage resources
@@ -335,25 +339,63 @@ sidebar:
               url: /oci/learn-about-oci.html
             - title: Quick start for OCI NetApp Storage Service
               url: /oci/quick-start-oci.html
-            - title: Add OCI credentials
+            - title: Add OCI credentials to your Workload Factory account
               url: /oci/add-credentials-oci.html
-            - title: Discover OCI Storage systems
+            - title: Discover OCI storage pools
               url: /oci/create-discover-systems.html
-            - title: Connect to an OCI Storage system 
+            - title: Create storage resources
+              entries:
+                - title: Create a storage VM
+                  url: /oci/create-storage-vm.html
+                - title: Create a volume
+                  url: /oci/create-volume.html
+            - title: Connect to a storage system with a link
               url: /oci/create-link.html
+            - title: Access your data
+              url: /oci/access-data.html
         - title: Protect your data
           entries: 
+            - title: Manage snapshot policies
+              url: /oci/manage-snapshot-policy.html
+            - title: Clone a volume
+              url: /oci/clone-volume.html
             - title: Create a cyber vault to protect data
-              url: /oci/create-cyber-vault.html         
-        - title: Manage OCI NetApp Storage Service resources
+              url: /oci/create-cyber-vault.html
+        - title: Manage OCI NetApp Storage Service in Workload Factory
           entries:
-            - title: Configuration analysis for OCI NetApp Storage Service
-              url: /oci/configuration-analysis.html
-            - title: Improve OCI NetApp Storage Service configurations
-              url: /oci/improve-configurations.html
-        - title: Reference 
-          entries: 
-            - title: Permissions reference for OCI NetApp Storage Service
+            - title: Implement storage pool best practices
+              entries:
+                - title: Configuration analysis for OCI NetApp Storage Service
+                  url: /oci/configuration-analysis.html
+                - title: Implement well-architected storage pool configurations
+                  url: /oci/improve-configurations.html
+            - title: Manage volumes
+              entries:
+                - title: View volume details
+                  url: /oci/view-volume-details.html
+                - title: Manage volume capacity
+                  url: /oci/manage-volume-capacity.html
+                - title: Manage volume settings
+                  url: /oci/manage-volume-settings.html
+                - title: Change a tiering policy
+                  url: /oci/change-tiering-policy.html
+                - title: Manage NFS export policies
+                  url: /oci/manage-nfs-export-policy.html
+                - title: Manage SMB/CIFS shares
+                  url: /oci/manage-cifs-share.html
+                - title: Split a cloned volume
+                  url: /oci/split-cloned-volume.html
+                - title: Delete a volume
+                  url: /oci/delete-volume.html
+            - title: Manage storage pools
+              entries:
+                - title: Manage storage pool capacity and inodes
+                  url: /oci/manage-storage-pool-capacity.html
+                - title: Manage storage pool settings
+                  url: /oci/manage-system-settings.html
+        - title: Reference
+          entries:
+            - title: Permissions for OCI NetApp Storage Service
               url: /oci/permissions-oci.html
     - title: Administer Workload Factory
       entries:

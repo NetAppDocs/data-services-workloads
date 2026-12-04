@@ -1,0 +1,58 @@
+---
+sidebar: sidebar
+permalink: oci/manage-volume-capacity.html
+keywords: volume size, adjust volume capacity, volume autogrow, set volume autogrow, manage volume capacity, oci nss volume, oci nss, oracle cloud infrastructure
+summary: "Adjust OCI NetApp Storage Service volume size manually or turn on volume autogrow in NetApp Workload Factory."
+---
+= Manage OCI NetApp Storage Service volume capacity in NetApp Workload Factory
+:icons: font
+:imagesdir: ../media/
+
+[.lead]
+Adjust Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) volume capacity in NetApp Workload Factory as your needs change. Increase or decrease volume size manually, or turn on volume autogrow to let Workload Factory manage capacity for you.
+
+// GitHub issue TLVeng/wfoci: confirm how OCI NSS volumes appear in the Volumes explorer.
+
+== Set volume autogrow
+Turn on volume autogrow to let Workload Factory manage volume capacity for you. You can disable it at any time.
+
+NOTE: Volume autogrow isn't supported for iSCSI volumes.
+
+.Before you begin
+* You must link:add-credentials-oci.html[grant credentials with the _operations and remediation_ permission policy^] in Workload Factory.
+* To enable volume autogrow, you must associate a link. link:create-link.html[Learn how to associate an existing link or to create and associate a new link^]. After you associate the link, return to this task.
+
+.Steps
+. Log in to the link:https://console.netapp.com[NetApp Console^].
+. Select the menu image:workloads-menu-icon.png[The hamburger menu icon is used to navigate to Workloads, the menu item for Workload Factory], *Workloads* > *Volumes explorer*.
+. Select the actions menu for the volume that you want to modify.
+. Select *Basic actions*, then *Set volume autogrow*.
+. In the Set autogrow dialog, enable volume autogrow to automatically expand the volume capacity until the volume reaches the maximum size. This feature accommodates increasing data usage, ensuring uninterrupted operations.
++
+Specify the maximum volume growth size and unit. The maximum growth size can't be smaller than the current volume size.
+. Select *Apply*.
+
+== Adjust volume capacity manually
+You can adjust volume capacity by increasing or decreasing the provisioned size of a volume.
+
+// GitHub issue TLVeng/wfoci: confirm the minimum and maximum sizes for OCI NSS FlexVol and FlexGroup volumes. The FSx for ONTAP limits are 20 MiB to 300 TiB for FlexVol volumes and 800 GiB to 2 PiB for FlexGroup volumes.
+
+For an iSCSI LUN, increasing the size of the volume also increases the size of the host LUN. After you increase volume capacity, follow the procedure provided by your host operating system to discover the new size of the LUN and expand the file system of the LUN.
+
+Decreasing volume size is supported only for NFS and SMB/CIFS volumes.
+
+.Before you begin
+* You must link:add-credentials-oci.html[grant credentials with the _operations and remediation_ permission policy^] in Workload Factory.
+* To adjust volume capacity, you must associate a link. link:create-link.html[Learn how to associate an existing link or to create and associate a new link^]. After you associate the link, return to this task.
+
+.Steps
+. Log in to the link:https://console.netapp.com[NetApp Console^].
+. Select the menu image:workloads-menu-icon.png[The hamburger menu icon is used to navigate to Workloads, the menu item for Workload Factory], *Workloads* > *Volumes explorer*.
+. Select the actions menu for the volume that you want to modify.
+. Select *Basic actions*, then *Adjust volume capacity*.
+. In the Adjust volume capacity dialog, set the *Provisioned capacity* and unit.
+. Select *Adjust* to apply the changes.
+
+.Related information
+* link:manage-storage-pool-capacity.html[Manage OCI NSS storage pool capacity and inodes]
+* link:manage-volume-settings.html[Manage OCI NSS volume settings]

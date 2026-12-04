@@ -1,0 +1,43 @@
+---
+sidebar: sidebar
+permalink: oci/manage-nfs-export-policy.html
+keywords: nfs, add export policy rule, export policy rule, export policy rules, export policy, change export policy, update export policy, modify export policy, oci nss volume, oci nss, oracle cloud infrastructure
+summary: "Manage the NFS export policy for an OCI NetApp Storage Service volume that uses NFSv3 or NFSv4.1 in NetApp Workload Factory."
+---
+= Manage the NFS export policy for an OCI NetApp Storage Service volume in NetApp Workload Factory
+:icons: font
+:imagesdir: ../media/
+
+[.lead]
+Manage the NFS export policy for an Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) volume that uses NFSv3 or NFSv4.1 in NetApp Workload Factory to control which clients can access the volume and what access they have.
+
+.About this task
+Managing a volume's export policy involves adding export policy rules that detail client specifications, access control, super user access, and NFS version. You can add more than one export policy rule and prioritize the rules.
+
+.Before you begin
+* You must link:add-credentials-oci.html[grant credentials with the _operations and remediation_ permission policy^] in Workload Factory.
+* To manage the NFS export policy, you must associate a link. link:create-link.html[Learn how to associate an existing link or to create and associate a new link^]. After the link associates, return to this task.
+* Determine the client specifications for the export policy rules. Valid values for the client specification are as follows:
+** IP addresses
+** IP addresses with subnet masks
+** IP addresses with a network mask
+** A netgroup name preceded by the "@" character
+** A domain name preceded by a period "."
+** Host names
+
+.Steps
+. Log in to the link:https://console.netapp.com[NetApp Console^].
+. Select the menu image:workloads-menu-icon.png[The hamburger menu icon is used to navigate to Workloads, the menu item for Workload Factory], *Workloads* > *Volumes explorer* > *OCI NetApp Storage Service*.
+. Select the actions menu for the volume whose NFS export policy you want to change.
+. Select *Advanced actions*, then *Manage NFS export policy*.
+. On the Manage NFS export policy page, provide the following:
+.. *Access control*: Select *Custom export policy* or *Existing export policy*.
++
+Alternatively, you can select *No access to the volume*.
+.. *Export policy name*: Optionally, enter a name for the export policy.
+.. *Add export policy rule*: Provide the following details and rank the rules, starting with #1 as the highest priority rule:
+... *Client specification*: Separate multiple values with commas.
+... *Access control*: Select *Read/Write*, *Read only*, or *No access* from the dropdown menu.
+... *Super user access*: Select *Yes* or *No*.
+... *NFS version*: Select *All*, *NFSv3*, or *NFSv4*.
+. Select *Apply*.

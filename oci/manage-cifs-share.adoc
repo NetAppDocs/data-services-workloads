@@ -1,0 +1,76 @@
+---
+sidebar: sidebar
+permalink: oci/manage-cifs-share.html
+keywords: cifs, smb, cifs share, smb share, create share, change share, delete share, oci nss volume, oci nss, oracle cloud infrastructure
+summary: "Create, change, or delete an SMB/CIFS share for an OCI NetApp Storage Service volume in NetApp Workload Factory, and control which users and groups can access it."
+---
+= Manage the SMB/CIFS share for an OCI NetApp Storage Service volume in NetApp Workload Factory
+:icons: font
+:imagesdir: ../media/
+
+[.lead]
+Create, change, or delete an SMB/CIFS share for an Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) volume in NetApp Workload Factory. Control which users and groups can access the share and the level of permissions they have.
+
+.Before you begin
+Before you begin, do the following:
+
+* You must link:add-credentials-oci.html[grant credentials with the _operations and remediation_ permission policy^] in Workload Factory.
+* To manage SMB/CIFS shares, you must associate a link. link:create-link.html[Learn how to associate an existing link or to create and associate a new link^]. After the link associates, return to this task.
+* Determine the users or groups to give access to and the level of permissions to give them.
+
+== Create an SMB/CIFS share for a volume
+Create an SMB/CIFS share for a volume. 
+
+NOTE: A CIFS server is required to create SMB/CIFS shares.
+
+.Steps
+. Log in to the link:https://console.netapp.com[NetApp Console^].
+. Select the menu image:workloads-menu-icon.png[The hamburger menu icon is used to navigate to Workloads, the menu item for Workload Factory], *Workloads* > *Volumes explorer*.
+. Select the actions menu of the volume to create the SMB/CIFS share for.
+. Select *Advanced actions*, then *Manage SMB/CIFS shares*.
+. On the Manage SMB/CIFS shares page, select *Create SMB/CIFS share*.
+. In the Create SMB/CIFS share dialog, provide the following:
+.. *Name*: Enter the name of the SMB/CIFS share.
+.. *Path*: Define the path using the default volume name, or provide a share to an internal directory.
++
+Valid path inputs for volume name, for example "avocado", are as follows:
++
+** /avocado
+** /avocado/folder
+** /avocado/folder/subfolder
+** /avocado/file-name
++
+Valid path inputs for share name, for example "Server", are as follows:
++
+** \\Server
+** \\Server\Projects
+** \\Server\Projects\Shared resources
+.. *Permissions*: Select Full control, Read/Write, Read, or No access, and then enter the users or groups separated by a semicolon ( ; ). Users and groups are case sensitive. Include the user's domain in the format "domain\username".
+. Select *Create*.
+
+== Change an SMB/CIFS share for a volume
+Change the SMB/CIFS share settings for a volume.
+
+.Steps
+. Log in to the link:https://console.netapp.com[NetApp Console^].
+. Select the menu image:workloads-menu-icon.png[The hamburger menu icon is used to navigate to Workloads, the menu item for Workload Factory], *Workloads* > *Volumes explorer*.
+. Select the actions menu of the volume to change the SMB/CIFS share for.
+. Select *Advanced actions*, then *Manage SMB/CIFS shares*.
+. On the Manage SMB/CIFS shares page, select *View and edit*.
+. Change the SMB/CIFS access permissions, or the users or groups to give permissions to.
++
+Changes might cause current users or groups to lose access to the SMB/CIFS share.
+. Select *Apply* to save the changes.
+
+== Delete an SMB/CIFS share for a volume
+Delete an SMB/CIFS share for a volume when users no longer need it.
+
+.Steps
+. Log in to the link:https://console.netapp.com[NetApp Console^].
+. Select the menu image:workloads-menu-icon.png[The hamburger menu icon is used to navigate to Workloads, the menu item for Workload Factory], *Workloads* > *Volumes explorer* > *OCI NetApp Storage Service*.
+. Select the actions menu of the volume to delete the SMB/CIFS share for.
+. Select *Advanced actions*, then *Manage SMB/CIFS shares*.
+. On the Manage SMB/CIFS shares page, select the actions menu of the SMB/CIFS share and then select *Delete*.
++
+Deleting the SMB/CIFS share makes it unavailable and inaccessible to any users who want to mount it.
+. In the Delete SMB/CIFS share dialog, select *Delete* to confirm deletion.
