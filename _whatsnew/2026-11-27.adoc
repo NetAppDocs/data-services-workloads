@@ -45,7 +45,7 @@ link:https://docs.netapp.com/us-en/data-services-workloads/gcnv/create-volume.ht
 
 === OCI NetApp Storage Service enhancements
 
-These enhancements cover storage VM creation, storage pool tags, SSD capacity adjustments, automatic capacity and inode management, and volume management for OCI NSS storage pools.
+The following enhancements are available for OCI NetApp Storage Service.
 
 ==== Create a storage VM for an OCI NSS storage pool
 
@@ -65,16 +65,13 @@ You can now manually increase the SSD storage capacity of an OCI NSS storage poo
 
 link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-storage-pool-capacity.html[Learn how to adjust storage pool capacity]
 
-==== Automatic capacity and inode management for OCI NSS storage pools
+==== Automatic inode management for OCI NSS storage pools
 
-You can now let Workload Factory manage the capacity of an OCI NSS storage pool and the inodes of its volumes automatically, so you don't need to monitor them manually. Workload Factory scans the storage pool every 30 minutes.
+You can now let Workload Factory manage the inodes of its volumes automatically, so you don't need to monitor them manually. Workload Factory scans the storage pool every 30 minutes. Automatic inode management increases the number of inodes (files) per volume up to the allowable limit, based on the warning threshold, threshold increase, and incremental increase that you set.
 
-* *Automatic capacity management*: adds incremental storage to the storage pool in incremental mode, which increases capacity by a fixed amount at a threshold, or in adaptive mode, which predicts capacity needs from historical data. Optionally, turn on capacity notifications to get alerts when the storage pool reaches a threshold and when Workload Factory increases capacity.
-* *Automatic inode management*: increases the number of inodes (files) per volume up to the allowable limit, based on the warning threshold, threshold increase, and incremental increase that you set.
+The feature requires a link and credentials with the _Operations and remediation_ permission policy.
 
-Both features require a link and credentials with the _Operations and remediation_ permission policy.
-
-link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-storage-pool-capacity.html[Learn how to enable automatic capacity and inode management]
+link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-storage-pool-capacity.html[Learn how to enable automatic inode management]
 
 ==== Create, view, and delete OCI NSS volumes
 
