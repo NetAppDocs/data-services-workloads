@@ -33,64 +33,33 @@ Review the following prerequisites before you create a volume:
 ** You must configure access for the protocol you select, either SMB/CIFS, NFS, or iSCSI.
 
 == Create a volume
-You can create a volume from the Workload Factory console. You can also use the following tools available in the Codebox: REST API, OCI Resource Manager, and Terraform. link:../admin/use-codebox.html#how-to-use-codebox[Learn how to use Codebox for automation].
-
-// GitHub issue TLVeng/wfoci: confirm which Codebox tools are available for OCI NSS volume creation.
+You can create a volume from the Workload Factory console. You can also use the REST API in the Codebox to automate volume creation. link:../admin/use-codebox.html#how-to-use-codebox[Learn how to use Codebox for automation].
 
 .Steps
 . Log in to the link:https://console.netapp.com[NetApp Console^].
 . Select the menu image:workloads-menu-icon.png[The hamburger menu icon is used to navigate to Workloads, the menu item for Workload Factory], *Workloads* > *Volumes explorer*.
-// GitHub issue TLVeng/wfoci: confirm how OCI NSS volumes appear in the Volumes explorer, for example, a tab or filter for OCI NetApp Storage Service.
 . Select *Create volume*.
-. On the Create volume page under General details, provide the following details:
-.. *Volume name*: Enter a name for the volume.
-.. *Workload*: Select the workload associated with the volume.
-.. *Storage VM name*: Select the storage VM to host the volume.
-.. *Volume style*: Select *FlexVol* or *FlexGroup* volume.
+. On the Create volume page under General details, provide the following:
 +
-* A _FlexVol volume_ is a type of logical storage in ONTAP that allows you to manage data. The FlexVol volume style is selected by default.
-* A _FlexGroup volume_ is a scale-out NAS container that provides high performance along with automatic load distribution and scalability. It consists of several member volumes (constituents) that share traffic transparently.
-// GitHub issue TLVeng/wfoci: confirm whether OCI NSS supports FlexGroup volumes and the size required per constituent.
-.. *Volume size*: Enter the volume size and unit.
-.. *Volume autogrow*: Optionally, enable volume autogrow to automatically expand volume capacity until the volume reaches the maximum size. This option is available when you select *File access* as the volume access type.
+* *Storage pool details*:
+** *Tenancy*: Select the tenancy to create the volume in.
+** *Region*: Select the region to create the volume in.
+** *Storage pool name*: Select the storage pool to create the volume in. *Volume details*:
+* *Volume name*: Enter a name for the volume.
+* *Storage VM name*: Select the storage VM to host the volume.
+* *Volume style*: Select *FlexVol* or *FlexGroup* volume.
 +
-Specify the maximum volume growth size and unit. You can't set the maximum growth size smaller than the current volume size.
-.. *Tags*: Optionally, add tags to the volume.
-// GitHub issue TLVeng/wfoci: confirm the maximum number of tags for an OCI NSS volume.
-. Under Access (only for storage pools with associated links), provide the following details:
-.. *Access type*: Select *File access* or *Block access*. Additional fields to configure volume access differ depending on your selection.
-* *File access*: allows multiple authorized users and devices access to the volume using SMB/CIFS, NFS, or dual (SMB/NFS) protocols.
-+
-Complete the following fields to set up file access to the volume.
-+
-** *NFS export policy*: Provide the following details to configure NFS access:
-*** *Access control*: Select *Custom export policy*, *Existing export policy*, or *No access to the volume* from the dropdown menu.
-*** *Export policy name*: For a custom export policy, enter a new policy name. For an existing export policy, select the policy name from the dropdown menu.
-*** *Add export policy rule*: Optionally, for a custom export policy, add export policy rules to the policy.
-** *SMB/CIFS share*: Provide the following:
-*** *Name*: Enter the SMB/CIFS share name to provide access.
-*** *Permissions*: Select Full control, Read/Write, Read, or No access, and then enter the users or groups separated by a semicolon ( ; ). Users or groups are case sensitive and the user's domain must be included using the format "domain\username".
-** *Security style*: For dual-protocol volumes, select either the UNIX or NTFS security style. UNIX is the default security style for dual-protocol volumes.
-* *Block access*: allows hosts running critical business applications access to the volume using the iSCSI protocol.
-+
-Complete the following fields to set up iSCSI block access to the volume:
-+
-** Select *Create a new initiator group* or *Map an existing initiator group*.
-** Select the *Host operating system* from the dropdown menu.
-** Enter an *Initiator group name* for a new initiator group.
-** Under Host Initiators, add one or more iSCSI qualified name (IQN) host initiators.
+** A _FlexVol volume_ is a type of logical storage in ONTAP that allows you to manage data. The FlexVol volume style is selected by default.
+** A _FlexGroup volume_ is a scale-out NAS container that provides high performance along with automatic load distribution and scalability. It consists of several member volumes (constituents) that share traffic transparently.
+
+* *Volume size*: Enter the volume size and unit.
 . Under Efficiency and protection, provide the following details:
-.. *Storage efficiency*: Enabled by default. Select to disable the feature.
-+
-ONTAP achieves storage efficiency using deduplication and compression features. Deduplication eliminates duplicate data blocks. Data compression compresses the data blocks to reduce the amount of physical storage that is required.
-.. *Snapshot policy*: Select the snapshot policy to specify the frequency and retention of snapshots. To display existing snapshot policies, you must link:create-link.html[associate a link].
-// GitHub issue TLVeng/wfoci: confirm the default snapshot policies for OCI NSS storage VMs and their schedules. FSx for ONTAP provides default, default-1weekly, and none.
-.. *Tiering policy*: Select the tiering policy for the data stored in the volume. _Balanced (Auto)_ is the default tiering policy when you create a volume in the Workload Factory console. link:change-tiering-policy.html[Learn about volume tiering policies].
+* *Snapshot policy*: Select the snapshot policy to specify the frequency and retention of snapshots. To display existing snapshot policies, you must link:create-link.html[associate a link].
 . Under Advanced configuration, enter the following details. The fields under this section differ based on the volume style that you select.
-.. *Junction path*: Enter the location in the storage VM's namespace where the volume gets mounted. The default junction path is `/<volume-name>`.
-.. *Aggregate name*: Only for FlexVol volumes. Select the aggregate to host the new volume.
-.. *Aggregates list*: Only for FlexGroup volumes. Add or remove aggregates. The minimum number of aggregates is one.
-.. *Number of constituents*: Only for FlexGroup volumes. Enter the number of constituents per aggregate.
+* *Junction path*: Enter the location in the storage VM's namespace where the volume gets mounted. The default junction path is `/<volume-name>`.
+* *Aggregate name*: Only for FlexVol volumes. Select the aggregate to host the new volume.
+* *Aggregates list*: Only for FlexGroup volumes. Add or remove aggregates. The minimum number of aggregates is one.
+* *Number of constituents*: Only for FlexGroup volumes. Enter the number of constituents per aggregate.
 . Select *Create*.
 
 .Related information
