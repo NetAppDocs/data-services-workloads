@@ -18,7 +18,7 @@ Tags can help you categorize your resources. You can add, edit, and remove volum
 
 .Steps
 . Log in to the link:https://console.netapp.com[NetApp Console^].
-. Select the menu image:workloads-menu-icon.png[The hamburger menu icon is used to navigate to Workloads, the menu item for Workload Factory], *Workloads* > *Volumes explorer*.
+. Select the menu image:workloads-menu-icon.png[The hamburger menu icon is used to navigate to Workloads, the menu item for Workload Factory], *Workloads* > *Volumes explorer* > *OCI NetApp Storage Service*.
 . Select the actions menu for the volume to modify tags for.
 . Select *Basic actions*, then *Manage volume tags*.
 . On the Manage volume tags page, add, edit, or remove tags.
