@@ -12,10 +12,10 @@ summary: "Review the Oracle Cloud Infrastructure NetApp Storage Service permissi
 :imagesdir: ../media/
 
 [.lead]
-Review the permissions required for managing Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) resources with NetApp Workload Factory.
+Review the IAM policies and permissions that NetApp Workload Factory requires to manage Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) resources in your tenancy. Use this information to create the cross-tenancy policy that grants Workload Factory access.
 
 == How Workload Factory uses OCI NetApp Storage Service permissions
-When you create a cross-tenancy policy that admits the Workload Factory identity into your tenancy, Workload Factory calls OCI APIs as that NetApp identity, and OCI checks each request against the permissions you granted.
+When you create a cross-tenancy policy that admits the Workload Factory identity into your tenancy, Workload Factory calls OCI APIs as that NetApp identity. OCI checks each request against the permissions you granted.
 
 You do not share user passwords or API keys. Access exists only while your policy is in place.
 
@@ -33,11 +33,11 @@ Workload Factory accesses your Oracle Cloud Infrastructure (OCI) tenancy only af
 
 Create that policy in the root compartment of your tenancy. The policy lists the exact permissions that Workload Factory can use, and OCI checks each API request against it. You can review the policy in the OCI Console and revoke it at any time to stop access.
 
-The following permission policy is available.
+The following permission policies are available:
 
 * *View, plan, and analyze*: View OCI NetApp Storage Service resources, learn about system health, get the well-architected analysis for your systems, and explore savings.
 
-//* *Operations and remediation*: Perform operational tasks like adjust storage system capacity and fix issues for your storage system configurations.
+* *Operations and remediation*: Perform operational tasks like adjust storage system capacity and fix issues for your storage system configurations.
 
 View the required policies:
 
@@ -69,7 +69,7 @@ Admit group NetAppOpsWF of tenancy NetAppWF to read netapp-work-request in tenan
 =====
 ====
 
-The following table displays the permissions for OCI NetApp Storage Service.
+Review each permission, its purpose, and the permission policy that includes it.
 
 .Table of permissions for OCI NetApp Storage Service
 [%collapsible]
