@@ -63,7 +63,7 @@ link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-system-set
 
 You can now manually increase the SSD storage capacity of an OCI NSS storage pool when usage exceeds your threshold, or reduce it to save money when you no longer need the capacity. This task requires credentials with the _Operations and remediation_ permission policy.
 
-link:https://docs.netapp.com/us-en/data-services-workloads/oci/adjust-storage-pool-capacity.html[Learn how to adjust storage pool capacity]
+link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-storage-pool-capacity.html[Learn how to adjust storage pool capacity]
 
 ==== Automatic capacity and inode management for OCI NSS storage pools
 
@@ -74,7 +74,7 @@ You can now let Workload Factory manage the capacity of an OCI NSS storage pool 
 
 Both features require a link and credentials with the _Operations and remediation_ permission policy.
 
-link:https://docs.netapp.com/us-en/data-services-workloads/oci/adjust-storage-pool-capacity.html[Learn how to enable automatic capacity and inode management]
+link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-storage-pool-capacity.html[Learn how to enable automatic capacity and inode management]
 
 ==== Create, view, and delete OCI NSS volumes
 

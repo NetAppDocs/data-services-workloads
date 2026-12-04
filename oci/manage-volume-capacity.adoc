@@ -54,5 +54,5 @@ Decreasing volume size is supported only for NFS and SMB/CIFS volumes.
 . Select *Adjust* to apply the changes.
 
 .Related information
-* link:adjust-storage-pool-capacity.html[Adjust OCI NSS storage pool capacity]
+* link:manage-storage-pool-capacity.html[Manage OCI NSS storage pool capacity and inodes]
 * link:manage-volume-settings.html[Manage OCI NSS volume settings]
