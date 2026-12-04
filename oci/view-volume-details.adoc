@@ -17,11 +17,17 @@ You must link:add-credentials-oci.html[grant credentials with the _view, plan, a
 .Steps
 . Log in to the link:https://console.netapp.com[NetApp Console^].
 . Select the menu image:workloads-menu-icon.png[The hamburger menu icon is used to navigate to Workloads, the menu item for Workload Factory], *Workloads* > *Volumes explorer*.
-// GitHub issue TLVeng/wfoci: confirm how OCI NSS volumes appear in the Volumes explorer, for example, a tab or filter for OCI NetApp Storage Service.
 . Review the volumes table, which shows details such as the volume name, storage pool, storage VM, protocol, and capacity.
-// GitHub issue TLVeng/wfoci: confirm the columns in the volumes table and the details on the volume details page.
-. Select a volume's name to open its details.
+. Select the actions menu for the volume, then *Basic actions*, and then *View volume details*.
++
+Volume details include the following sections:
++
+* General details
+* Distribution
+* Consumption
+* Access
+* Protection
 
 .Related information
-* link:access-data.html[Get the mount command for an OCI NSS volume]
+* link:manage-volume-capacity.html[Manage volume capacity]
 * link:manage-volume-settings.html[Manage OCI NSS volume settings]
