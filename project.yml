@@ -342,7 +342,7 @@ sidebar:
             - title: Add OCI credentials to your Workload Factory account
               url: /oci/add-credentials-oci.html
             - title: Discover OCI storage pools
-              url: /oci/create-discover-systems.htm              
+              url: /oci/create-discover-systems.html
             - title: Create storage resources
               entries:
                 - title: Create a storage VM
@@ -355,6 +355,10 @@ sidebar:
               url: /oci/access-data.html
         - title: Protect your data
           entries: 
+            - title: Manage snapshot policies
+              url: /oci/manage-snapshot-policy.html
+            - title: Clone a volume
+              url: /oci/clone-volume.html
             - title: Create a cyber vault to protect data
               url: /oci/create-cyber-vault.html
         - title: Manage OCI NetApp Storage Service in Workload Factory

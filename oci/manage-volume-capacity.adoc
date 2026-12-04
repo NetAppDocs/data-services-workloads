@@ -20,7 +20,7 @@ NOTE: Volume autogrow isn't supported for iSCSI volumes.
 
 .Before you begin
 * You must link:add-credentials-oci.html[grant credentials with the _operations and remediation_ permission policy^] in Workload Factory.
-* To enable volume autogrow, you must associate a link. link:create-link.html[Learn how to associate an existing link or to create and associate a new link^]. After the link associates, return to this task.
+* To enable volume autogrow, you must associate a link. link:create-link.html[Learn how to associate an existing link or to create and associate a new link^]. After you associate the link, return to this task.
 
 .Steps
 . Log in to the link:https://console.netapp.com[NetApp Console^].
@@ -43,7 +43,7 @@ Decreasing volume size is supported only for NFS and SMB/CIFS volumes.
 
 .Before you begin
 * You must link:add-credentials-oci.html[grant credentials with the _operations and remediation_ permission policy^] in Workload Factory.
-* To adjust volume capacity, you must associate a link. link:create-link.html[Learn how to associate an existing link or to create and associate a new link^]. After the link associates, return to this task.
+* To adjust volume capacity, you must associate a link. link:create-link.html[Learn how to associate an existing link or to create and associate a new link^]. After you associate the link, return to this task.
 
 .Steps
 . Log in to the link:https://console.netapp.com[NetApp Console^].

@@ -2,14 +2,14 @@
 sidebar: sidebar
 permalink: oci/manage-storage-pool-capacity.html
 keywords: adjust capacity, adjust ssd capacity, increase storage pool capacity, decrease storage pool capacity, automatic capacity management, inodes, automatic inode management, oci nss, oracle cloud infrastructure
-summary: "Adjust the SSD storage capacity of an Oracle Cloud Infrastructure NetApp Storage Service storage pool manually, or let NetApp Workload Factory manage capacity and volume inodes automatically."
+summary: "Adjust the SSD storage capacity of an Oracle Cloud Infrastructure NetApp Storage Service storage pool and enable automatic inode management in NetApp Workload Factory."
 ---
-= Manage OCI NetApp Storage Service storage pool capacity and inodes in NetApp Workload Factory
+= Manage OCI NSS storage pool capacity and inodes in NetApp Workload Factory
 :icons: font
 :imagesdir: ../media/
 
 [.lead]
-Adjust the solid-state drive (SSD) storage capacity of an Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) storage pool to match the needs of workloads with varying active working sets in NetApp Workload Factory. Manually increase capacity when usage exceeds your threshold, or reduce it when you're not using the working sets to save money. 
+Adjust the solid-state drive (SSD) storage capacity of an Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) storage pool in NetApp Workload Factory to match the needs of workloads with varying active working sets. Increase capacity when usage exceeds your threshold, or reduce it to save money when you don't need the working sets. You can also enable automatic inode management to increase the number of inodes per volume up to the allowable limit.
 
 == Adjust storage pool capacity manually
 With elastic storage pool capacity, you can dynamically adjust the capacity of your storage pools to match the needs of your workloads.
@@ -35,13 +35,13 @@ Enable automatic inode management to increase the number of inodes (files) per v
 Only one account can manage these features.
 
 .About this task
-Workload Factory scans the OCI NSS storage pool every 30 minutes to verify available volume inodes and to check if incremental inodes need to be added. The count increases based on automatic inode management thresholds.
+Workload Factory scans the OCI NSS storage pool every 30 minutes to verify available volume inodes and to check whether incremental inodes need to be added. The count increases based on automatic inode management thresholds.
 
 .Before you begin
 Consider the following before you begin:
 
 * You must link:add-credentials-oci.html[grant credentials with the _operations and remediation_ permission policy^] in Workload Factory to complete this task.
-* To manage volume inodes automatically, you must associate a link. link:create-link.html[Learn how to associate an existing link or to create and associate a new link^]. After the link associates, return to this task.
+* To manage volume inodes automatically, you must associate a link. link:create-link.html[Learn how to associate an existing link or to create and associate a new link^]. After you associate the link, return to this task.
 
 .Steps
 . Log in to the link:https://console.netapp.com[NetApp Console^].

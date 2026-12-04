@@ -29,8 +29,8 @@ Review the following prerequisites before you create a volume:
 * You must have a storage VM. link:create-storage-vm.html[Learn how to create a storage VM].
 * You must link:add-credentials-oci.html[grant credentials with the _creation and deletion_ permission policy^] in Workload Factory.
 * For protocol access, complete the following:
-** To configure access to the volume, you must associate a link. link:create-link.html[Learn how to associate an existing link or to create and associate a new link]. After the link associates, return to this task.
-** You must configure access for the protocol you select, either SMB/CIFS, NFS, or iSCSI.
+** To configure access to the volume, you must associate a link. link:create-link.html[Learn how to associate an existing link or to create and associate a new link]. After you associate the link, return to this task.
+** You must configure access for the protocol you select: SMB/CIFS, NFS, or iSCSI.
 
 == Create a volume
 You can create a volume from the Workload Factory console. You can also use the REST API in the Codebox to automate volume creation. link:../admin/use-codebox.html#how-to-use-codebox[Learn how to use Codebox for automation].
@@ -44,7 +44,8 @@ You can create a volume from the Workload Factory console. You can also use the 
 * *Storage pool details*:
 ** *Tenancy*: Select the tenancy to create the volume in.
 ** *Region*: Select the region to create the volume in.
-** *Storage pool name*: Select the storage pool to create the volume in. *Volume details*:
+** *Storage pool name*: Select the storage pool to create the volume in.
+* *Volume details*:
 * *Volume name*: Enter a name for the volume.
 * *Storage VM name*: Select the storage VM to host the volume.
 * *Volume style*: Select *FlexVol* or *FlexGroup* volume.
@@ -56,7 +57,7 @@ You can create a volume from the Workload Factory console. You can also use the 
 . Under Efficiency and protection, provide the following details:
 * *Snapshot policy*: Select the snapshot policy to specify the frequency and retention of snapshots. To display existing snapshot policies, you must link:create-link.html[associate a link].
 . Under Advanced configuration, enter the following details. The fields under this section differ based on the volume style that you select.
-* *Junction path*: Enter the location in the storage VM's namespace where the volume gets mounted. The default junction path is `/<volume-name>`.
+* *Junction path*: Enter the location in the storage VM's namespace where the volume is mounted. The default junction path is `/<volume-name>`.
 * *Aggregate name*: Only for FlexVol volumes. Select the aggregate to host the new volume.
 * *Aggregates list*: Only for FlexGroup volumes. Add or remove aggregates. The minimum number of aggregates is one.
 * *Number of constituents*: Only for FlexGroup volumes. Enter the number of constituents per aggregate.

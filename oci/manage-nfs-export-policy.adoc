@@ -35,7 +35,7 @@ Managing a volume's export policy involves adding export policy rules that detai
 +
 Alternatively, you can select *No access to the volume*.
 .. *Export policy name*: Optionally, enter a name for the export policy.
-.. *Add export policy rule*: Provide the following details and rank the rules starting with #1 as the priority rule:
+.. *Add export policy rule*: Provide the following details and rank the rules, starting with #1 as the highest priority rule:
 ... *Client specification*: Separate multiple values with commas.
 ... *Access control*: Select *Read/Write*, *Read only*, or *No access* from the dropdown menu.
 ... *Super user access*: Select *Yes* or *No*.

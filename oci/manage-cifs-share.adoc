@@ -45,7 +45,7 @@ Valid path inputs for share name, for example "Server", are as follows:
 ** \\Server
 ** \\Server\Projects
 ** \\Server\Projects\Shared resources
-.. *Permissions*: Select Full control, Read/Write, Read, or No access, and then enter the users or groups separated by a semicolon ( ; ). Users or groups are case sensitive and the user's domain must be included using the format "domain\username".
+.. *Permissions*: Select Full control, Read/Write, Read, or No access, and then enter the users or groups separated by a semicolon ( ; ). Users and groups are case sensitive. Include the user's domain in the format "domain\username".
 . Select *Create*.
 
 == Change an SMB/CIFS share for a volume

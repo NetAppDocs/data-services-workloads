@@ -11,7 +11,7 @@ summary: "Split a cloned OCI NetApp Storage Service FlexVol volume from its pare
 [.lead]
 Split a cloned Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) FlexVol volume from its parent volume to make the clone a normal read/write FlexVol volume in NetApp Workload Factory.
 
-Data is accessible on the clone and the parent during the split. The split process only updates metadata and requires minimal IO. No data blocks are copied.
+Data is accessible on the clone and the parent during the split. The split process updates only metadata and requires minimal I/O. No data blocks are copied.
 
 .About this task
 The clone splitting operation involves the following:
@@ -38,4 +38,4 @@ Consider the following before you split a cloned volume:
 . In the Split volume dialog, confirm the split.
 
 .Result
-The volume clone is split from its parent volume and appears in the Volumes explorer as a normal FlexVol volume.
+The cloned volume is split from its parent volume and appears in the Volumes explorer as a normal FlexVol volume.

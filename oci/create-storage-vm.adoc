@@ -31,7 +31,7 @@ You can create a storage VM from the Workload Factory console. You can also use 
 . On the Create storage VM page, under Storage VM configuration, provide the following:
 .. *Name*: Enter a name for the storage VM.
 .. *Compartment*: Select the Compartment ID to create the storage VM in.
-.. *Tags*: Optionally, add up to 10tags to the storage VM.
+.. *Tags*: Optionally, add up to 10 tags to the storage VM.
 . Select *Create*.
 
 .Related information

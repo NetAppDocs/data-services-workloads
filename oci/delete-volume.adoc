@@ -2,7 +2,7 @@
 sidebar: sidebar
 permalink: oci/delete-volume.html
 keywords: delete volume, volume deletion, oci nss volume, oci nss, oracle cloud infrastructure
-summary: "Delete a volume that you no longer need from an OCI NetApp Storage Service storage pool in NetApp Workload Factory to free up space. This operation is irreversible."
+summary: "Delete an unneeded volume from an OCI NetApp Storage Service storage pool in NetApp Workload Factory after you remove its replication relationships and split its clones."
 ---
 = Delete an OCI NetApp Storage Service volume in NetApp Workload Factory
 :icons: font
@@ -23,7 +23,7 @@ Parent volumes that have clones cannot be deleted until all clones are deleted.
 .Before you begin
 Complete the following tasks before you delete a volume:
 
-* You must link:add-credentials-oci.html[grant credentials with the _creation and deletion_ permission policy^] in Workload Factory.
+* Credentials: You must link:add-credentials-oci.html[grant credentials with the _creation and deletion_ permission policy^] in Workload Factory.
 * Replication relationships: Delete all existing replication relationships for this volume before you delete the volume so that no broken relationships remain.
 * Clones: You can't delete a parent volume if it has a clone. link:split-cloned-volume.html[Split the clone] from the parent volume first.
 

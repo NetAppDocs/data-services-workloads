@@ -2,7 +2,7 @@
 sidebar: sidebar
 permalink: oci/permissions-oci.html
 keywords: Oracle Cloud Infrastructure NetApp Storage Service,oci nss, permissions, actions
-summary: "To use NetApp Workload Factory features and services, you'll need to provide permissions so that Workload Factory can perform operations in your cloud environment." 
+summary: "Review the Oracle Cloud Infrastructure NetApp Storage Service permissions and cross-tenancy IAM policies that NetApp Workload Factory needs to access resources in your OCI tenancy." 
 ---
 = OCI NetApp Storage Service permissions for NetApp Workload Factory
 :hardbreaks:
@@ -21,17 +21,17 @@ You do not share user passwords or API keys. Access exists only while your polic
 
 == Cross-tenancy trust
 
-NetApp operates the `workload-factory-OCI-SN` group in a NetApp-owned OCI tenancy. You establish a cross-tenancy policy in the tenancy root compartment that grants this group a narrow, explicit set of permissions in your tenancy. Every OCI API call is evaluated against this contract per request; you can audit and revoke it at any time.
+NetApp operates the `workload-factory-OCI-SN` group in a NetApp-owned OCI tenancy. You establish a cross-tenancy policy in the tenancy root compartment that grants this group a narrow, explicit set of permissions in your tenancy. OCI evaluates every API call against this policy. You can audit and revoke the policy at any time.
 
 === OCI NetApp Storage Service tenancy
 The default tenancy for OCI NSS is the tenancy root compartment of your OCI tenancy.
 
-Optionally, when you require least privilege, you can replace in tenancy with in compartment <name> on each line.
+Optionally, for least privilege, replace "in tenancy" with "in compartment <name>" on each policy line.
 
 == IAM policies for OCI NSS
 Workload Factory accesses your Oracle Cloud Infrastructure (OCI) tenancy only after you add a cross-tenancy policy that admits the Workload Factory service. 
 
-Create that policy in the root compartment of your tenancy. The policy lists the exact permissions Workload Factory is allowed to use. Each API request is checked against it. You can review the policy in the OCI Console and revoke it at any time to stop access.
+Create that policy in the root compartment of your tenancy. The policy lists the exact permissions that Workload Factory can use, and OCI checks each API request against it. You can review the policy in the OCI Console and revoke it at any time to stop access.
 
 The following permission policy is available.
 
