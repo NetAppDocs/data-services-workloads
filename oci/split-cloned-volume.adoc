@@ -1,0 +1,43 @@
+---
+sidebar: sidebar
+permalink: oci/split-cloned-volume.html
+keywords: split clone volume, split cloned volume, flexclone, flexvol volume, oci nss volume, oci nss, oracle cloud infrastructure
+summary: "Split a cloned OCI NetApp Storage Service FlexVol volume from its parent volume in NetApp Workload Factory to make the clone a normal read/write FlexVol volume."
+---
+= Split a cloned OCI NetApp Storage Service volume in NetApp Workload Factory
+:icons: font
+:imagesdir: ../media/
+
+[.lead]
+Split a cloned Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) FlexVol volume from its parent volume to make the clone a normal read/write FlexVol volume in NetApp Workload Factory.
+
+Data is accessible on the clone and the parent during the split. The split process only updates metadata and requires minimal IO. No data blocks are copied.
+
+.About this task
+The clone splitting operation involves the following:
+
+* You can't create new snapshots of the FlexClone volume during the split operation.
+* You can't split a FlexClone volume from its parent volume if it belongs to a data protection relationship.
+* If you take the FlexClone volume offline during the split, the split operation suspends. When you bring the FlexClone volume back online, the split operation resumes.
+* After the split, both the parent FlexVol volume and the clone require the full space allocation determined by their volume guarantees.
+* After you split a FlexClone volume from its parent, you can't rejoin them.
+
+.Before you begin
+Consider the following before you split a cloned volume:
+
+* You must link:add-credentials-oci.html[grant credentials with the _operations and remediation_ permission policy^] in Workload Factory.
+* To split a cloned volume, you must associate a link. link:create-link.html[Learn how to associate an existing link or to create and associate a new link^]. After you associate the link, return to this task.
+* The FlexClone volume must be online when the split operation begins.
+* The parent volume must be online for the split to succeed.
+
+.Steps
+. Log in to the link:https://console.netapp.com[NetApp Console^].
+. Select the menu image:workloads-menu-icon.png[The hamburger menu icon is used to navigate to Workloads, the menu item for Workload Factory], *Workloads* > *Volumes explorer*.
+// GitHub issue TLVeng/wfoci: confirm how OCI NSS volumes appear in the Volumes explorer.
+. Select the actions menu of the cloned volume to split.
+. Select *Data protection actions*, then *Split cloned volume*.
+// GitHub issue TLVeng/wfoci: confirm the confirmation button name in the Split volume dialog. The FSx for ONTAP page says Delete.
+. In the Split volume dialog, confirm the split.
+
+.Result
+The volume clone is split from its parent volume and appears in the Volumes explorer as a normal FlexVol volume.

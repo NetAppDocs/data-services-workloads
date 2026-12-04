@@ -1,0 +1,88 @@
+---
+sidebar: sidebar
+permalink: oci/manage-system-settings.html
+keywords: manage tags, storage pool tags, create tags, edit tags, manage ontap credentials, ontap credentials, restricted credentials, read-only user, primary credentials, oci vault, aiops, oci nss, oracle cloud infrastructure
+summary: "Manage the tags and the primary and restricted ONTAP credentials for an Oracle Cloud Infrastructure NetApp Storage Service system in NetApp Workload Factory so that your resources stay organized and AI operations run with a read-only ONTAP user."
+---
+= Manage OCI NetApp Storage Service system settings in NetApp Workload Factory
+:icons: font
+:imagesdir: ../media/
+
+[.lead]
+Manage the settings of an Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) system in NetApp Workload Factory to keep your resources organized with tags and to control which ONTAP credentials Workload Factory uses for management tasks and for AI operations.
+
+== Manage OCI NSS storage pool tags
+Tags can help you categorize your resources. You can add, edit, and remove tags for a storage pool at any time in NetApp Workload Factory.
+
+.Before you begin
+You must link:add-credentials-oci.html[grant credentials with the _operations and remediation_ permission policy^] in Workload Factory to complete this task.
+
+// GitHub issue TLVeng/wfoci: confirm the menu option name and whether tags are OCI freeform tags, defined tags, or both.
+.Steps
+. Log in to the link:https://console.netapp.com[NetApp Console^].
+. Select the menu image:workloads-menu-icon.png[The hamburger menu icon is used to navigate to Workloads, the menu item for Workload Factory], *Workloads* > *Storage*.
+. Select *OCI NetApp Storage Service* > *Inventory*.
+. In the *Inventory*, select the options menu of the storage pool to update, and then select *Manage storage pool tags*.
+. In the *Manage storage pool tags* dialog, add, edit, or remove tags as needed.
+// GitHub issue TLVeng/wfoci: confirm the maximum number of tags for an OCI NSS storage pool. The FSx for ONTAP limit is 50.
+. Select *Apply*.
+
+== Manage ONTAP credentials
+Manage ONTAP credentials for an OCI NSS storage pool so that AI operations can't change your ONTAP system. Workload Factory has two types of ONTAP credentials: primary and restricted.
+
+Primary ONTAP credentials:: The credentials that you entered when you associated a link with the storage pool. Workload Factory uses them for management operations.
+
+Restricted ONTAP credentials:: The credentials of a read-only ONTAP user. Workload Factory uses them only for AI operations (AIOps) such as Ask Me and the AI agents. Write operations never run with the restricted credentials.
+
+You can perform the following tasks:
+
+* Update the primary ONTAP credentials.
+* Replace the restricted ONTAP credentials that Workload Factory created with the credentials of your own read-only user.
+
+Both credential sets support the Workload Factory credentials service (user name and password) and OCI Vault. Workload Factory stores credentials encrypted. Credentials never appear in the user interface, in API responses, or in logs.
+
+.About this task
+Workload Factory handles restricted ONTAP credentials as follows:
+
+* If you haven't provided restricted credentials and AI needs to perform an operation on the system, Workload Factory automatically creates a read-only ONTAP user and role. No manual ONTAP setup is needed.
+* If a cluster-scoped user isn't available, Workload Factory creates an SVM-scoped user for each storage VM. All storage VMs in the cluster use the same user name and password.
+* When you create a storage VM, Workload Factory creates the read-only user for it if Workload Factory created the existing user. If you provided your own user, Workload Factory uses the same credentials for the new storage VM.
+* Users that Workload Factory creates are labeled *Created by Workload Factory*.
+* If Workload Factory can't create the user, Tracker shows a detailed error that explains the issue.
+
+With the restricted credentials, AI operations can read inventory, capacity, and performance data, and list storage VMs, volumes, and aggregates.
+
+// GitHub issues TLVeng/wfoci 1309 and 1324: confirm whether OCI NSS supports a cluster-scoped read-only role. Issue 1326 says only an SVM-level read-only role is available.
+
+.Before you begin
+You must associate a link with the storage pool to manage ONTAP credentials. link:create-link.html[Learn how to associate an existing link or to create and associate a new link^].
+
+.Steps
+. Log in to the link:https://console.netapp.com[NetApp Console^].
+. Select the menu image:workloads-menu-icon.png[The hamburger menu icon is used to navigate to Workloads, the menu item for Workload Factory], *Workloads* > *Storage*.
+. Select *OCI NetApp Storage Service* > *Inventory*.
+. Select the storage pool to open its resource page.
+. Select the options menu, and then select *Manage ONTAP credentials*.
++
+If the storage pool doesn't have a link, select *Associate link* to open the link association wizard. After the link associates, return to this task.
+. Update the primary ONTAP credentials, the restricted ONTAP credentials, or both.
++
+For each credential set, choose the authentication method:
++
+* *Workload Factory*: Enter the ONTAP user name and password.
+* *OCI secret management - OCI Vault Key*: Enter the vault secret OCID. This method is available only when the link function was deployed with OCI Vault support.
++
+For restricted credentials, enter the credentials of a read-only user whose scope matches the scope that Workload Factory shows, either cluster-scoped or SVM-scoped. For an SVM-scoped user, use the same user name and password for every storage VM in the cluster.
+. Select *Apply*.
+
+.Result
+Workload Factory uses the updated credentials for later operations on the storage pool.
+
+== ONTAP role and commands for the read-only user
+Review the ONTAP role and commands that Workload Factory creates for the read-only user, and the ones that you need if you create your own read-only user.
+
+// GitHub issues TLVeng/wfoci 1309 and 1324: add the exact ONTAP role name, the commands that Workload Factory runs, and the commands for a customer-created cluster-scoped and SVM-scoped user.
+
+.Related information
+* link:create-link.html[Connect to an OCI NSS system with a link]
+* link:../admin/learn-agent.html[Learn about the AI agents in Workload Factory]

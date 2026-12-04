@@ -68,3 +68,70 @@ Admit group NetAppOpsWF of tenancy NetAppWF to read netapp-work-request in tenan
 --
 =====
 ====
+
+The following table displays the permissions for OCI NetApp Storage Service.
+
+.Table of permissions for OCI NetApp Storage Service
+[%collapsible]
+====
+[cols="2, 2, 1",options="header"]
+|===
+
+| Purpose
+| Permission
+| Permission policy
+
+| View tenancy details
+| inspect tenancies
+| View, plan, and analyze
+
+| View compartments
+| read compartments
+| View, plan, and analyze
+
+| View compute instances
+| read instance-family
+| View, plan, and analyze
+
+| View metrics for storage resources
+| read metrics
+| View, plan, and analyze
+
+| Read log content
+| read log-content
+| View, plan, and analyze
+
+| Use networking resources
+| use virtual-network-family
+| View, plan, and analyze
+
+| View file storage resources
+| read file-family
+| View, plan, and analyze
+
+| Manage the link function
+| manage functions-family
+| View, plan, and analyze
+
+| View log groups
+| read log-groups
+| View, plan, and analyze
+
+| View storage pools
+| read netapp-storage-pool
+| View, plan, and analyze
+
+| View storage VMs
+| read netapp-svm
+| View, plan, and analyze
+
+| View work requests
+| read netapp-work-request
+| View, plan, and analyze
+
+|===
+// GitHub issue TLVeng/wfoci 1308: add rows for the Operations and remediation and Creation and deletion permissions, and confirm the purpose of each permission.
+// Operations and remediation must cover managing storage pool tags, adjusting SSD capacity, automatic capacity management, and automatic inode management.
+// Operations and remediation must also cover volume settings (workloads, mount points, tags, storage efficiency), volume capacity and autogrow, snapshot policy assignment, splitting clones, tiering policies, NFS export policies, and SMB/CIFS shares.
+// Creation and deletion must cover creating storage VMs, and creating, cloning, and deleting volumes.
+====

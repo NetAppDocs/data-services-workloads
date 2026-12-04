@@ -1,0 +1,53 @@
+---
+sidebar: sidebar
+permalink: oci/create-storage-vm.html
+keywords: create storage VM, create svm, storage vm, svm, oci nss, oracle cloud infrastructure, storage pool
+summary: "Create a storage VM (SVM) for an Oracle Cloud Infrastructure NetApp Storage Service storage pool to provide storage and data services for your workloads in NetApp Workload Factory."
+---
+= Create a storage VM for an OCI NetApp Storage Service storage pool
+:icons: font
+:imagesdir: ../media/
+
+[.lead]
+Create a storage VM (SVM) for an Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) storage pool to give your workloads virtual access to storage and data services in NetApp Workload Factory.
+
+.About this task
+Storage VMs are isolated file servers that you can use to access the data from each workload in Workload Factory Storage. Each storage VM has its own administrative credentials and endpoints for administering and accessing data.
+
+Clients and workstations access data in OCI NSS by mounting a volume, CIFS/SMB share, or iSCSI LUN hosted by a storage VM through the storage VM endpoint (IP address).
+
+.Before you begin
+* You must link:add-credentials-oci.html[grant credentials with the _creation and deletion_ permission policy^] in Workload Factory to complete this task.
+* Verify the supported number of storage VMs per storage pool.
+// GitHub issue TLVeng/wfoci: confirm the maximum number of storage VMs per OCI NSS storage pool and add a link to the Oracle documentation.
+
+== Create a storage VM
+
+You can create a storage VM from the Workload Factory console. You can also use the following tools available in the Codebox: REST API, OCI Resource Manager, and Terraform. link:../admin/use-codebox.html#how-to-use-codebox[Learn how to use Codebox for automation^].
+
+// GitHub issue TLVeng/wfoci: confirm which Codebox tools are available for OCI NSS storage VM creation.
+
+NOTE: When you use Terraform from Codebox, the code that you copy or download hides the `vsadmin` password. You'll need to re-enter the password when you run the code.
+
+// GitHub issue TLVeng/wfoci: confirm the name of the storage pool admin user (the FSx equivalent is fsxadmin) and whether it can be used as the storage VM credentials.
+
+.Steps
+. Log in to the link:https://console.netapp.com[NetApp Console^].
+. Select the menu image:workloads-menu-icon.png[The hamburger menu icon is used to navigate to Workloads, the menu item for Workload Factory], *Workloads* > *Storage*.
+. Select *OCI NetApp Storage Service* > *Inventory*.
+. Select the storage pool to open its resource page.
+. Under Storage VMs, select *Create storage VM*.
+. On the Create storage VM page, under Storage VM configuration, provide the following:
+.. *Name*: Enter a name for the storage VM.
+.. *Storage VM credentials*: Provide a password for this storage VM's `vsadmin` user.
+.. *Root volume security style*: Select the root volume security style depending on the type of clients that access your data: UNIX (Linux clients), NTFS (Windows clients), or Mixed.
+.. *Tags*: Optionally, add tags to the storage VM.
+// GitHub issue TLVeng/wfoci: confirm the maximum number of tags for an OCI NSS storage VM.
+. Select *Create*.
+
+.Result
+Workload Factory creates the storage VM. If Workload Factory created the read-only ONTAP user for the storage pool, it also creates the read-only user for the new storage VM. link:manage-system-settings.html#manage-ontap-credentials[Learn about restricted ONTAP credentials].
+
+.Related information
+* link:manage-system-settings.html[Manage OCI NetApp Storage Service system settings]
+* link:permissions-oci.html[Permissions reference for OCI NetApp Storage Service]

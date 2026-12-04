@@ -35,6 +35,10 @@ sidebar:
           entries: 
             - title: Learn about FSx for ONTAP
               url: /fsx-storage/learn-fsx-ontap.html
+            - title: Quick start for FSx for ONTAP
+              url: /fsx-storage/quick-start-fsx.html
+            - title: Add AWS credentials to your Workload Factory account
+              url: /fsx-storage/add-credentials.html
             - title: Explore savings
               url: /fsx-storage/explore-savings.html
             - title: Create storage resources
@@ -351,6 +355,38 @@ sidebar:
               url: /oci/configuration-analysis.html
             - title: Improve OCI NetApp Storage Service configurations
               url: /oci/improve-configurations.html
+            - title: Manage OCI NetApp Storage Service system settings
+              url: /oci/manage-system-settings.html
+            - title: Create a storage VM
+              url: /oci/create-storage-vm.html
+            - title: Adjust OCI NSS storage pool capacity
+              url: /oci/adjust-storage-pool-capacity.html
+        - title: Manage OCI NetApp Storage Service volumes
+          entries:
+            - title: Create a volume
+              url: /oci/create-volume.html
+            - title: View volume details
+              url: /oci/view-volume-details.html
+            - title: Access volume data
+              url: /oci/access-data.html
+            - title: Manage volume settings
+              url: /oci/manage-volume-settings.html
+            - title: Manage volume capacity
+              url: /oci/manage-volume-capacity.html
+            - title: Assign snapshot policies to volumes
+              url: /oci/manage-snapshot-policy.html
+            - title: Clone a volume
+              url: /oci/clone-volume.html
+            - title: Split a cloned volume
+              url: /oci/split-cloned-volume.html
+            - title: Change the tiering policy of a volume
+              url: /oci/change-tiering-policy.html
+            - title: Manage the NFS export policy
+              url: /oci/manage-nfs-export-policy.html
+            - title: Manage SMB/CIFS shares
+              url: /oci/manage-cifs-share.html
+            - title: Delete a volume
+              url: /oci/delete-volume.html
         - title: Reference 
           entries: 
             - title: Permissions reference for OCI NetApp Storage Service
